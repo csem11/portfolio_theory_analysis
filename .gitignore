@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.egg-info/
+dist/
+build/
+
+# Per-ticker OHLCV (large); regenerate with scripts/sp500_data_backfill.py
+data/sp500_daily/
